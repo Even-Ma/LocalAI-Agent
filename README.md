@@ -140,6 +140,8 @@ python main.py search_image "A cute cat sleeping on the sofa"
 
 <video src="assets/images/redpandacompress_demo.mp4" autoplay="false" controls="controls" width="800" height="600"></video>
 
+(assets/images/redpandacompress_demo.mp4)
+
 ## 6. 项目结构说明
 
 ```text
