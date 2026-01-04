@@ -1,0 +1,6 @@
+chromadb
+sentence-transformers
+openai
+pypdf
+Pillow
+tqdm
