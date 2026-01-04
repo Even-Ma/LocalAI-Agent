@@ -138,7 +138,7 @@ python main.py search_image "A cute cat sleeping on the sofa"
 
 ### 5.4 演示视频
 
-<video src="assets/images/demo.mp4" autoplay="false" controls="controls" width="800" height="600"></video>
+<video src="assets/images/redpandacompress_demo.mp4" autoplay="false" controls="controls" width="800" height="600"></video>
 
 ## 6. 项目结构说明
 
