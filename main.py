@@ -1,6 +1,5 @@
 import argparse
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] = "7"
 import glob
 from tqdm import tqdm
 import config
